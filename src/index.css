@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f7f8fa;
+  color: #1a1a1a;
+  line-height: 1.5;
+}
+
+.app {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  color: #34495e;
+}
+
+/* Guest List */
+.guest-list ul {
+  list-style: none;
+}
+
+.guest-list li {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.15s;
+}
+
+.guest-list li:hover {
+  background: #f0f7ff;
+}
+
+.guest-list li strong {
+  color: #2980b9;
+}
+
+.guest-list li span {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Guest Details */
+.guest-details p {
+  margin-bottom: 0.75rem;
+}
+
+.guest-details strong {
+  display: inline-block;
+  min-width: 70px;
+  color: #2c3e50;
+}
+
+button {
+  margin-top: 1.5rem;
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+.status {
+  text-align: center;
+  color: #7f8c8d;
+  margin: 1rem 0;
+}
+
+.error {
+  color: #c0392b;
+  text-align: center;
+  margin: 1rem 0;
+  font-weight: 500;
+}
